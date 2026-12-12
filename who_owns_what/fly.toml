@@ -4,7 +4,7 @@
 #
 
 app = "who-owns-what"
-primary_region = "ord"
+primary_region = "iad"
 kill_signal = "SIGTERM"
 swap_size_mb = 512
 
